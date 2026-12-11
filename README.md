@@ -787,4 +787,4 @@ Ide pengembangan:
 
 ## Lisensi
 
-Proyek ini bersifat privat dan belum memiliki lisensi publik. Seluruh hak penggunaan diserahkan kepada pemilik proyek. Tambahkan file `LICENSE` jika proyek akan dipublikasikan.
+Proyek ini bersifat privat dan belum memiliki lisensi publik. Seluruh hak penggunaan diserahkan kepada pemilik proyek.
