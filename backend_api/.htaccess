@@ -1,0 +1,17 @@
+# Teruskan header Authorization ke PHP (php-cgi/Apache).
+# Diperlukan agar autentikasi Bearer token bekerja di Laragon.
+CGIPassAuth On
+
+<IfModule mod_setenvif.c>
+    SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
